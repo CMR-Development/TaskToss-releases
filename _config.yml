@@ -1,0 +1,5 @@
+title: TaskToss
+description: Support and privacy for TaskToss, a free Windows tray app that turns what you've selected into a task.
+theme: jekyll-theme-minimal
+exclude:
+  - README.md
