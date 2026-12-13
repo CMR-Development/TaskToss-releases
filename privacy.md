@@ -34,6 +34,25 @@ servers and no TaskToss account.
 Your task manager sign-in is kept in Windows Credential Manager on this PC, never in TaskToss's own files. You can
 disconnect in TaskToss's Settings (Manage…, then Disconnect), or remove it in Control Panel > Credential Manager.
 
+## Google user data
+
+If you connect Google Tasks, TaskToss asks Google for permission to manage your tasks (the Google Tasks scope). It
+uses that permission for only two things:
+
+- **reading the names of your task lists**, so you can choose which list a task goes to;
+- **adding the task you confirm** to the list you chose.
+
+It doesn't read, change or delete your existing tasks, and it uses no other Google data. On this PC, TaskToss
+keeps which list you used last, and its history of tossed tasks records the name of the list each one went to (see
+"What stays on this PC"). Nothing from your Google account is sent anywhere except back to Google, shared with anyone
+else, or used for advertising, and no person reads it. Disconnecting in TaskToss's Settings removes TaskToss's access
+from this PC; to revoke it at Google as well, remove TaskToss at
+[myaccount.google.com/connections](https://myaccount.google.com/connections).
+
+TaskToss's use and transfer of information received from Google APIs to any other app will adhere to the
+[Google API Services User Data Policy](https://developers.google.com/terms/api-services-user-data-policy), including
+the Limited Use requirements.
+
 ## Restarting Slack or WhatsApp
 
 Slack and WhatsApp share their messages with Windows' accessibility interface only if they started while Windows
