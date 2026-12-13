@@ -12,8 +12,8 @@ does with your information.
 TaskToss reads only when you press its shortcut, and only what's in front of you:
 
 - **What you've selected:** text, files in File Explorer, or an email, chat message or calendar event you've
-  selected or have open. For some apps (Outlook, Gmail, Slack, WhatsApp, Google Messages, Google Calendar and
-  others), it reads the selected item's details too: for example a message's sender, subject, text and a link back
+  selected or have open. For some apps (Outlook, Gmail, Slack, Teams, WhatsApp, Google Messages, Google Calendar
+  and others), it reads the selected item's details too: for example a message's sender, subject, text and a link back
   to it, or an event's time and place.
 - **Which app and window it came from**, so the task can say where it came from.
 
