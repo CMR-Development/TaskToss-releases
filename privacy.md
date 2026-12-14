@@ -95,8 +95,8 @@ version about once a day; you can turn that off in Settings. Neither sends anyth
 
 ## Deleting your information
 
-- **On this PC:** delete TaskToss's folder (see above), or uninstall the Store version. Remove your task manager
-  sign-in with Disconnect (Settings > Manage…) or in Credential Manager.
+- **On this PC:** delete TaskToss's folder (see above), or uninstall the Store version. Uninstalling doesn't remove
+  your task manager sign-in: remove it with Disconnect (Settings > Manage…) or in Credential Manager.
 - **Tasks you've added** are in your task manager, under your control there.
 - **Feedback you sent** is deleted automatically after 365 days, or sooner if you ask (see Send feedback).
 
