@@ -89,8 +89,8 @@ restarts the app, and turns the setting back as it was once the app is ready. It
 ## What stays on this PC
 
 Everything TaskToss saves stays in one folder on this PC: **%LOCALAPPDATA%\TaskToss** for the version you download,
-or the app's own folder for the Microsoft Store version, which Windows removes when you uninstall it. **Open
-TaskToss folder** in the tray icon's menu opens it. It holds:
+or the app's own folder for the Microsoft Store version, which Windows removes when you uninstall it. The
+**Open** button next to "TaskToss folder" in Settings opens it. It holds:
 
 - your settings;
 - a history of the tasks you've tossed: the title, where it came from, the list and due date. A task's notes (such
