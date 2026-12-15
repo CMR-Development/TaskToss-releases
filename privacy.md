@@ -53,6 +53,33 @@ TaskToss's use and transfer of information received from Google APIs to any othe
 [Google API Services User Data Policy](https://developers.google.com/terms/api-services-user-data-policy), including
 the Limited Use requirements.
 
+## How your information is protected
+
+TaskToss protects your information, including the Google user data described above, in these ways:
+
+- **Encrypted in transit.** Every connection TaskToss makes, to Google, to your other task manager and to the
+  feedback service, uses HTTPS (TLS). TaskToss makes no unencrypted connections over the internet.
+- **No TaskToss servers.** Your tasks go straight from your PC to your task manager, and your Google data goes only
+  to Google. Neither passes through, or is stored on, a server run by TaskToss.
+- **Secure sign-in.** You sign in on Google's own page in your browser, so TaskToss never sees your Google password.
+  TaskToss uses Google's recommended sign-in method for desktop apps (OAuth 2.0 with PKCE and a random "state" value
+  that is checked when Google returns), so another app can't take over the sign-in. The sign-in returns only to
+  TaskToss on your own PC.
+- **Only the access it needs.** TaskToss asks for the Google Tasks permission alone. It never asks for access to
+  your Gmail, contacts, calendar, Drive or any other Google data.
+- **Sign-in tokens are encrypted.** The tokens that let TaskToss add tasks for you are kept in Windows Credential
+  Manager, which encrypts them and ties them to your Windows user account. They're never written to TaskToss's own
+  files or its log. Disconnecting deletes them from your PC.
+- **Local files are private to you.** What TaskToss saves on your PC (see "What stays on this PC") is in your own user
+  folder, which Windows lets only your account and the PC's administrators open. If your PC uses BitLocker or device
+  encryption, those files are encrypted on disk too. You can delete them at any time.
+- **Feedback is minimized and encrypted.** Before anything is sent, Send feedback replaces your user name, PC name,
+  email addresses and other personal details with placeholders, and shows you what will be sent. It goes over
+  HTTPS and is stored encrypted by Cloudflare, where only the developer can read it, and it's deleted after 365 days.
+  It never includes your Google data or your tasks, unless you type them into your notes yourself.
+- **No sale, no ads, no human reading.** Your information is never sold, shared, used for advertising or read by a
+  person.
+
 ## Restarting Slack or WhatsApp
 
 Slack and WhatsApp share their messages with Windows' accessibility interface only if they started while Windows
